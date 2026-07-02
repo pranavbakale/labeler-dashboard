@@ -1,0 +1,221 @@
+/* :root {
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --text: #1a1a1a;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --brand: #2563eb;
+  --accent: #10b981;
+  --warn: #f59e0b;
+  --line: #d1d5db;
+  --chart-line: #2563eb;
+  --chart-fill: rgba(37, 99, 235, 0.15);
+  --bar-fill: #111827;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0b1020;
+  --surface: #0f172a;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --border: #1f2937;
+  --brand: #60a5fa;
+  --accent: #34d399;
+  --warn: #fbbf24;
+  --line: #1f2937;
+  --chart-line: #60a5fa;
+  --chart-fill: rgba(96, 165, 250, 0.18);
+  --bar-fill: #e5e7eb;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.container { max-width: 1280px; margin: 0 auto; padding: 24px; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.04);
+}
+
+.hstack { display: flex; gap: 16px; align-items: center; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.label { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+.stat-label { font-size: 12px; color: var(--muted); }
+.stat-value { font-size: 22px; font-weight: 600; }
+
+select, input[type="number"], input[type="date"] {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+
+h1 { margin: 0 0 6px; }
+h3 { margin: 6px 0 12px; }
+
+.button {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.button:hover { border-color: var(--brand); }
+
+.badge {
+  background: var(--chart-fill);
+  color: var(--brand);
+  border: 1px solid var(--border);
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.table th, .table td { padding: 10px; border-bottom: 1px solid var(--border); text-align: left; }
+.table th { color: var(--muted); font-weight: 600; } */
+
+
+
+
+
+
+
+
+
+
+
+
+:root {
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --text: #1a1a1a;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --brand: #2563eb;
+  --accent: #10b981;
+  --warn: #f59e0b;
+  --line: #d1d5db;
+  --chart-line: #2563eb;
+  --chart-fill: rgba(37, 99, 235, 0.15);
+  --bar-fill: #111827;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0b1020;
+  --surface: #0f172a;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --border: #1f2937;
+  --brand: #60a5fa;
+  --accent: #34d399;
+  --warn: #fbbf24;
+  --line: #1f2937;
+  --chart-line: #60a5fa;
+  --chart-fill: rgba(96, 165, 250, 0.18);
+  --bar-fill: #e5e7eb;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.container { max-width: 1280px; margin: 0 auto; padding: 24px; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.04);
+}
+
+.hstack { display: flex; gap: 16px; align-items: center; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.label { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+.stat-label { font-size: 12px; color: var(--muted); }
+.stat-value { font-size: 22px; font-weight: 600; }
+
+select, input[type="number"], input[type="date"] {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+
+h1 { margin: 0 0 6px; }
+h3 { margin: 6px 0 12px; }
+
+.button {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.button:hover { border-color: var(--brand); }
+
+.badge {
+  background: var(--chart-fill);
+  color: var(--brand);
+  border: 1px solid var(--border);
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.table th, .table td { padding: 10px; border-bottom: 1px solid var(--border); text-align: left; }
+.table th { color: var(--muted); font-weight: 600; }
+
+/* Fix for overlapping filter boxes */
+.filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  align-items: end;
+}
+
+.filters-grid .span-2 {
+  grid-column: span 2;
+}
+
+@media (max-width: 1100px) {
+  .filters-grid .span-2 {
+    grid-column: span 1;
+  }
+}
+
+select,
+input[type="number"],
+input[type="date"] {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Remove input spinners for cleaner look */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
